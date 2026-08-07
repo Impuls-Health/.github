@@ -1,5 +1,5 @@
 <a href="https://impuls-health.org">
-  <img src="./logo.png" alt="IMPULS Logo" height="64" />
+  <img src="./logo.png" alt="IMPULS Logo" height="85" />
 </a>
 
 # IMPULS – Initiative for Medicine, Technology and Society
